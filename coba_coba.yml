@@ -1,0 +1,2382 @@
+# The configurations that used for the recording, feel free to edit them
+config:
+
+  # Specify a command to be executed
+  # like `/bin/bash -l`, `ls`, or any other commands
+  # the default is bash for Linux
+  # or powershell.exe for Windows
+  command: powershell.exe
+  
+  # Specify the current working directory path
+  # the default is the current working directory path
+  cwd: C:\xampp2\mysql\bin
+  
+  # Export additional ENV variables
+  env:
+    recording: true
+  
+  # Explicitly set the number of columns
+  # or use `auto` to take the current
+  # number of columns of your shell
+  cols: 172
+  
+  # Explicitly set the number of rows
+  # or use `auto` to take the current
+  # number of rows of your shell
+  rows: 40
+  
+  # Amount of times to repeat GIF
+  # If value is -1, play once
+  # If value is 0, loop indefinitely
+  # If value is a positive number, loop n times
+  repeat: 0
+  
+  # Quality
+  # 1 - 100
+  quality: 100
+  
+  # Delay between frames in ms
+  # If the value is `auto` use the actual recording delays
+  frameDelay: auto
+  
+  # Maximum delay between frames in ms
+  # Ignored if the `frameDelay` isn't set to `auto`
+  # Set to `auto` to prevent limiting the max idle time
+  maxIdleTime: 2000
+  
+  # The surrounding frame box
+  # The `type` can be null, window, floating, or solid`
+  # To hide the title use the value null
+  # Don't forget to add a backgroundColor style with a null as type
+  frameBox:
+    type: floating
+    title: Terminalizer
+    style:
+      border: 0px black solid
+      # boxShadow: none
+      # margin: 0px
+  
+  # Add a watermark image to the rendered gif
+  # You need to specify an absolute path for
+  # the image on your machine or a URL, and you can also
+  # add your own CSS styles
+  watermark:
+    imagePath: null
+    style:
+      position: absolute
+      right: 15px
+      bottom: 15px
+      width: 100px
+      opacity: 0.9
+  
+  # Cursor style can be one of
+  # `block`, `underline`, or `bar`
+  cursorStyle: block
+  
+  # Font family
+  # You can use any font that is installed on your machine
+  # in CSS-like syntax
+  fontFamily: "Monaco, Lucida Console, Ubuntu Mono, Monospace"
+  
+  # The size of the font
+  fontSize: 12
+  
+  # The height of lines
+  lineHeight: 1
+  
+  # The spacing between letters
+  letterSpacing: 0
+  
+  # Theme
+  theme:
+    background: "transparent"
+    foreground: "#afafaf"
+    cursor: "#c7c7c7"
+    black: "#232628"
+    red: "#fc4384"
+    green: "#b3e33b"
+    yellow: "#ffa727"
+    blue: "#75dff2"
+    magenta: "#ae89fe"
+    cyan: "#708387"
+    white: "#d5d5d0"
+    brightBlack: "#626566"
+    brightRed: "#ff7fac"
+    brightGreen: "#c8ed71"
+    brightYellow: "#ebdf86"
+    brightBlue: "#75dff2"
+    brightMagenta: "#ae89fe"
+    brightCyan: "#b1c6ca"
+    brightWhite: "#f9f9f4"
+  
+# Records, feel free to edit them
+records:
+  - delay: 1723
+    content: "\e[?9001h\e[?1004h"
+  - delay: 173
+    content: "\e[?25l\e[2J\e[m\e[HWindows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\e[4;1HInstall the latest PowerShell for new features and improvements! https://aka.ms/PSWindows\e]0;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\a\e[?25h"
+  - delay: 15
+    content: "\e[?25l\e[6;1H\e]0;Administrator: C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\a\e[?25h"
+  - delay: 327
+    content: 'PS C:\xampp2\mysql\bin> '
+  - delay: 2791
+    content: "\e[?25l"
+  - delay: 18
+    content: "\e[91m\e[6;23H> \e[37m.\e[?25h"
+  - delay: 4096
+    content: "\e[m\e[?25l"
+  - delay: 20
+    content: "\e[6;23H> \e[93m.\\\e[?25h"
+  - delay: 466
+    content: "\e[m\e[?25l"
+  - delay: 15
+    content: "\e[93m\e[6;25H.\\m\e[?25h"
+  - delay: 355
+    content: "\e[m\e[?25l"
+  - delay: 15
+    content: "\e[93m\e[6;25H.\\my\e[?25h"
+  - delay: 282
+    content: "\e[m\e[?25l"
+  - delay: 24
+    content: "\e[93m\e[6;25H.\\mys\e[?25h"
+  - delay: 550
+    content: "\e[m\e[?25l"
+  - delay: 15
+    content: "\e[93m\e[6;25H.\\mysq\e[?25h"
+  - delay: 195
+    content: "\e[m\e[?25l"
+  - delay: 14
+    content: "\e[93m\e[6;25H.\\mysql\e[?25h"
+  - delay: 3564
+    content: "\e[m\e[?25l"
+  - delay: 20
+    content: "\e[93m\e[6;25H.\\mysql \e[?25h"
+  - delay: 418
+    content: "\e[m\e[?25l"
+  - delay: 16
+    content: "\e[93m\e[6;25H.\\mysql \e[37m-\e[?25h"
+  - delay: 942
+    content: "\e[m\e[?25l"
+  - delay: 24
+    content: "\e[93m\e[6;25H.\\mysql \e[90m-u\e[?25h"
+  - delay: 441
+    content: "\e[m\e[?25l"
+  - delay: 25
+    content: "\e[93m\e[6;25H.\\mysql \e[90m-u \e[?25h"
+  - delay: 1940
+    content: "\e[m\e[?25l"
+  - delay: 21
+    content: "\e[93m\e[6;25H.\\mysql \e[90m-u \e[37mr\e[?25h"
+  - delay: 221
+    content: "\e[m\e[?25l"
+  - delay: 21
+    content: "\e[93m\e[6;25H.\\mysql \e[90m-u \e[37mro\e[?25h"
+  - delay: 124
+    content: "\e[m\e[?25l"
+  - delay: 20
+    content: "\e[93m\e[6;25H.\\mysql \e[90m-u \e[37mroo\e[?25h"
+  - delay: 724
+    content: "\e[m\e[?25l"
+  - delay: 18
+    content: "\e[93m\e[6;25H.\\mysql \e[90m-u \e[37mroot\e[?25h"
+  - delay: 622
+    content: "\e[m\e[?25l"
+  - delay: 23
+    content: "\e[93m\e[6;25H.\\mysql \e[90m-u \e[37mroot \e[?25h"
+  - delay: 1075
+    content: "\e[m\e[?25l"
+  - delay: 23
+    content: "\e[93m\e[6;25H.\\mysql \e[90m-u \e[37mroot -\e[?25h"
+  - delay: 218
+    content: "\e[m\e[?25l"
+  - delay: 23
+    content: "\e[93m\e[6;25H.\\mysql \e[90m-u \e[37mroot \e[90m-p\e[?25h"
+  - delay: 2127
+    content: "\e[m"
+  - delay: 18
+    content: "\r\n"
+  - delay: 40
+    content: E
+  - delay: 23
+    content: 'nter password: '
+  - delay: 1532
+    content: "\r\n"
+  - delay: 35
+    content: Welcome to the MariaDB monitor.  Commands end with ; or \g.
+  - delay: 14
+    content: "\e[?25l\r\nYour MariaDB connection id is 11\r\nServer version: 10.4.32-MariaDB mariadb.org binary distribution\e[12;1HCopyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.\e[14;1HType 'help;' or '\\h' for help. Type '\\c' to clear the current input statement.\e[16;1HMariaDB [(none)]> \e[?25h"
+  - delay: 1742
+    content: C
+  - delay: 222
+    content: R
+  - delay: 173
+    content: E
+  - delay: 132
+    content: A
+  - delay: 160
+    content: T
+  - delay: 268
+    content: E
+  - delay: 513
+    content: ' '
+  - delay: 5306
+    content: D
+  - delay: 152
+    content: A
+  - delay: 132
+    content: T
+  - delay: 127
+    content: A
+  - delay: 797
+    content: B
+  - delay: 150
+    content: A
+  - delay: 271
+    content: S
+  - delay: 129
+    content: E
+  - delay: 409
+    content: ' '
+  - delay: 2432
+    content: l
+  - delay: 303
+    content: u
+  - delay: 242
+    content: 'n'
+  - delay: 1530
+    content: o
+  - delay: 719
+    content: r
+  - delay: 167
+    content: a
+  - delay: 166
+    content: e
+  - delay: 951
+    content: b
+  - delay: 139
+    content: a
+  - delay: 119
+    content: 'n'
+  - delay: 232
+    content: g
+  - delay: 4517
+    content: ;
+  - delay: 7032
+    content: "\r\n"
+  - delay: 10
+    content: "\e[?25lQuery OK, 1 row affected (0.004 sec)\e[19;1HMariaDB [(none)]> \e[?25h"
+  - delay: 3973
+    content: U
+  - delay: 817
+    content: S
+  - delay: 165
+    content: E
+  - delay: 930
+    content: ' '
+  - delay: 899
+    content: l
+  - delay: 298
+    content: u
+  - delay: 248
+    content: 'n'
+  - delay: 654
+    content: o
+  - delay: 394
+    content: r
+  - delay: 174
+    content: a
+  - delay: 124
+    content: e
+  - delay: 681
+    content: b
+  - delay: 139
+    content: a
+  - delay: 139
+    content: 'n'
+  - delay: 248
+    content: g
+  - delay: 6202
+    content: ;
+  - delay: 2656
+    content: "\r\n"
+  - delay: 13
+    content: "Database changed\r\nMariaDB [lunoraebang]> "
+  - delay: 2893
+    content: C
+  - delay: 457
+    content: R
+  - delay: 154
+    content: E
+  - delay: 136
+    content: A
+  - delay: 150
+    content: T
+  - delay: 206
+    content: E
+  - delay: 318
+    content: ' '
+  - delay: 389
+    content: T
+  - delay: 170
+    content: A
+  - delay: 161
+    content: B
+  - delay: 417
+    content: L
+  - delay: 333
+    content: E
+  - delay: 296
+    content: ' '
+  - delay: 916
+    content: p
+  - delay: 306
+    content: e
+  - delay: 242
+    content: l
+  - delay: 185
+    content: a
+  - delay: 221
+    content: 'n'
+  - delay: 259
+    content: g
+  - delay: 120
+    content: g
+  - delay: 145
+    content: a
+  - delay: 457
+    content: 'n'
+  - delay: 1302
+    content: (
+  - delay: 932
+    content: "\r\n"
+  - delay: 18
+    content: '    -> '
+  - delay: 890
+    content: i
+  - delay: 612
+    content: d
+  - delay: 964
+    content: _
+  - delay: 849
+    content: p
+  - delay: 254
+    content: e
+  - delay: 248
+    content: l
+  - delay: 187
+    content: a
+  - delay: 222
+    content: 'n'
+  - delay: 243
+    content: g
+  - delay: 140
+    content: g
+  - delay: 119
+    content: a
+  - delay: 602
+    content: 'n'
+  - delay: 1175
+    content: ' '
+  - delay: 1077
+    content: I
+  - delay: 217
+    content: 'N'
+  - delay: 260
+    content: T
+  - delay: 254
+    content: ' '
+  - delay: 656
+    content: A
+  - delay: 653
+    content: U
+  - delay: 275
+    content: T
+  - delay: 458
+    content: O
+  - delay: 795
+    content: _
+  - delay: 5865
+    content: I
+  - delay: 552
+    content: 'N'
+  - delay: 506
+    content: C
+  - delay: 335
+    content: R
+  - delay: 221
+    content: E
+  - delay: 704
+    content: M
+  - delay: 303
+    content: E
+  - delay: 366
+    content: 'N'
+  - delay: 307
+    content: T
+  - delay: 3051
+    content: ' '
+  - delay: 635
+    content: P
+  - delay: 378
+    content: R
+  - delay: 275
+    content: I
+  - delay: 226
+    content: M
+  - delay: 234
+    content: A
+  - delay: 504
+    content: R
+  - delay: 286
+    content: 'Y'
+  - delay: 1360
+    content: ' '
+  - delay: 541
+    content: K
+  - delay: 304
+    content: E
+  - delay: 278
+    content: 'Y'
+  - delay: 986
+    content: ','
+  - delay: 408
+    content: "\r\n"
+  - delay: 15
+    content: '    -> '
+  - delay: 4076
+    content: 'n'
+  - delay: 167
+    content: a
+  - delay: 128
+    content: m
+  - delay: 157
+    content: a
+  - delay: 1449
+    content: _
+  - delay: 1208
+    content: p
+  - delay: 301
+    content: e
+  - delay: 760
+    content: l
+  - delay: 228
+    content: a
+  - delay: 227
+    content: 'n'
+  - delay: 259
+    content: g
+  - delay: 129
+    content: g
+  - delay: 171
+    content: a
+  - delay: 448
+    content: 'n'
+  - delay: 2631
+    content: ' '
+  - delay: 740
+    content: V
+  - delay: 218
+    content: A
+  - delay: 255
+    content: R
+  - delay: 237
+    content: C
+  - delay: 313
+    content: H
+  - delay: 160
+    content: A
+  - delay: 193
+    content: R
+  - delay: 4323
+    content: (
+  - delay: 1110
+    content: '1'
+  - delay: 315
+    content: '0'
+  - delay: 163
+    content: '0'
+  - delay: 2521
+    content: )
+  - delay: 1392
+    content: ' '
+  - delay: 4538
+    content: 'N'
+  - delay: 264
+    content: O
+  - delay: 361
+    content: T
+  - delay: 457
+    content: ' '
+  - delay: 468
+    content: 'N'
+  - delay: 265
+    content: U
+  - delay: 560
+    content: L
+  - delay: 614
+    content: L
+  - delay: 1109
+    content: ','
+  - delay: 606
+    content: "\r\n"
+  - delay: 24
+    content: '    -> '
+  - delay: 3656
+    content: 'n'
+  - delay: 244
+    content: o
+  - delay: 794
+    content: _
+  - delay: 924
+    content: h
+  - delay: 542
+    content: p
+  - delay: 1574
+    content: ' '
+  - delay: 1178
+    content: V
+  - delay: 213
+    content: A
+  - delay: 209
+    content: R
+  - delay: 255
+    content: C
+  - delay: 330
+    content: H
+  - delay: 140
+    content: A
+  - delay: 179
+    content: R
+  - delay: 1154
+    content: (
+  - delay: 1140
+    content: '1'
+  - delay: 602
+    content: '6'
+  - delay: 3412
+    content: )
+  - delay: 1665
+    content: ','
+  - delay: 489
+    content: "\r\n"
+  - delay: 15
+    content: '    -> '
+  - delay: 3156
+    content: t
+  - delay: 192
+    content: a
+  - delay: 220
+    content: 'n'
+  - delay: 254
+    content: g
+  - delay: 143
+    content: g
+  - delay: 154
+    content: a
+  - delay: 656
+    content: l
+  - delay: 1137
+    content: _
+  - delay: 925
+    content: d
+  - delay: 155
+    content: a
+  - delay: 217
+    content: f
+  - delay: 204
+    content: t
+  - delay: 135
+    content: a
+  - delay: 107
+    content: r
+  - delay: 1664
+    content: ' '
+  - delay: 1323
+    content: D
+  - delay: 181
+    content: A
+  - delay: 157
+    content: T
+  - delay: 241
+    content: E
+  - delay: 1114
+    content: "\r\n"
+  - delay: 12
+    content: '    -> '
+  - delay: 4575
+    content: )
+  - delay: 1608
+    content: ;
+  - delay: 2363
+    content: "\r\n"
+  - delay: 31
+    content: 'Query OK, 0 rows affected (0.030 sec)'
+  - delay: 15
+    content: "\e[?25l\e[29;1HMariaDB [lunoraebang]> \e[?25h"
+  - delay: 9362
+    content: C
+  - delay: 279
+    content: R
+  - delay: 194
+    content: E
+  - delay: 169
+    content: A
+  - delay: 580
+    content: T
+  - delay: 227
+    content: E
+  - delay: 346
+    content: ' '
+  - delay: 381
+    content: T
+  - delay: 203
+    content: A
+  - delay: 136
+    content: B
+  - delay: 416
+    content: L
+  - delay: 393
+    content: E
+  - delay: 1056
+    content: ' '
+  - delay: 1483
+    content: r
+  - delay: 357
+    content: u
+  - delay: 186
+    content: a
+  - delay: 147
+    content: 'n'
+  - delay: 227
+    content: g
+  - delay: 1169
+    content: _
+  - delay: 633
+    content: k
+  - delay: 174
+    content: a
+  - delay: 532
+    content: r
+  - delay: 1157
+    content: a
+  - delay: 502
+    content: o
+  - delay: 158
+    content: k
+  - delay: 450
+    content: e
+  - delay: 2388
+    content: (
+  - delay: 2242
+    content: "\r\n"
+  - delay: 22
+    content: '    -> '
+  - delay: 1332
+    content: i
+  - delay: 341
+    content: d
+  - delay: 1053
+    content: _
+  - delay: 1404
+    content: r
+  - delay: 342
+    content: u
+  - delay: 168
+    content: a
+  - delay: 137
+    content: 'n'
+  - delay: 247
+    content: g
+  - delay: 2232
+    content: ' '
+  - delay: 773
+    content: I
+  - delay: 192
+    content: 'N'
+  - delay: 322
+    content: T
+  - delay: 3457
+    content: ' '
+  - delay: 652
+    content: A
+  - delay: 870
+    content: U
+  - delay: 260
+    content: T
+  - delay: 328
+    content: O
+  - delay: 290
+    content: ' '
+  - delay: 2000
+    content: "\e[?25l\e[30;21H     \e[30;21H\e[?25h"
+  - delay: 1148
+    content: A
+  - delay: 243
+    content: U
+  - delay: 250
+    content: T
+  - delay: 823
+    content: O
+  - delay: 843
+    content: _
+  - delay: 781
+    content: I
+  - delay: 199
+    content: 'N'
+  - delay: 343
+    content: C
+  - delay: 218
+    content: R
+  - delay: 241
+    content: E
+  - delay: 492
+    content: M
+  - delay: 140
+    content: E
+  - delay: 107
+    content: 'N'
+  - delay: 290
+    content: T
+  - delay: 2252
+    content: ' '
+  - delay: 515
+    content: P
+  - delay: 366
+    content: R
+  - delay: 201
+    content: I
+  - delay: 211
+    content: M
+  - delay: 189
+    content: A
+  - delay: 219
+    content: R
+  - delay: 271
+    content: 'Y'
+  - delay: 730
+    content: ' '
+  - delay: 190
+    content: K
+  - delay: 1003
+    content: E
+  - delay: 203
+    content: 'Y'
+  - delay: 1289
+    content: ','
+  - delay: 251
+    content: "\r\n"
+  - delay: 23
+    content: '    -> '
+  - delay: 7014
+    content: 'n'
+  - delay: 109
+    content: a
+  - delay: 87
+    content: m
+  - delay: 89
+    content: a
+  - delay: 1141
+    content: _
+  - delay: 853
+    content: r
+  - delay: 421
+    content: u
+  - delay: 178
+    content: a
+  - delay: 162
+    content: 'n'
+  - delay: 261
+    content: g
+  - delay: 1538
+    content: ' '
+  - delay: 993
+    content: V
+  - delay: 186
+    content: A
+  - delay: 182
+    content: R
+  - delay: 241
+    content: C
+  - delay: 318
+    content: H
+  - delay: 141
+    content: A
+  - delay: 197
+    content: R
+  - delay: 910
+    content: ' '
+  - delay: 1589
+    content: "\e[?25l\e[31;19H        \e[31;19H\e[?25h"
+  - delay: 1740
+    content: V
+  - delay: 157
+    content: A
+  - delay: 177
+    content: R
+  - delay: 218
+    content: C
+  - delay: 428
+    content: H
+  - delay: 154
+    content: A
+  - delay: 152
+    content: R
+  - delay: 1324
+    content: (
+  - delay: 1663
+    content: '5'
+  - delay: 275
+    content: '0'
+  - delay: 2582
+    content: )
+  - delay: 2713
+    content: ' '
+  - delay: 1524
+    content: 'N'
+  - delay: 227
+    content: O
+  - delay: 410
+    content: T
+  - delay: 2537
+    content: ' '
+  - delay: 432
+    content: 'N'
+  - delay: 325
+    content: U
+  - delay: 340
+    content: L
+  - delay: 139
+    content: L
+  - delay: 1864
+    content: ','
+  - delay: 247
+    content: "\r\n"
+  - delay: 17
+    content: '    -> '
+  - delay: 3885
+    content: k
+  - delay: 151
+    content: a
+  - delay: 114
+    content: p
+  - delay: 154
+    content: a
+  - delay: 703
+    content: s
+  - delay: 192
+    content: i
+  - delay: 287
+    content: t
+  - delay: 168
+    content: a
+  - delay: 242
+    content: s
+  - delay: 386
+    content: ' '
+  - delay: 750
+    content: I
+  - delay: 182
+    content: 'N'
+  - delay: 271
+    content: T
+  - delay: 784
+    content: ','
+  - delay: 935
+    content: "\r\n"
+  - delay: 19
+    content: '    -> '
+  - delay: 2809
+    content: t
+  - delay: 149
+    content: a
+  - delay: 115
+    content: r
+  - delay: 359
+    content: i
+  - delay: 449
+    content: f
+  - delay: 1612
+    content: _
+  - delay: 828
+    content: p
+  - delay: 254
+    content: e
+  - delay: 194
+    content: r
+  - delay: 845
+    content: _
+  - delay: 803
+    content: j
+  - delay: 171
+    content: a
+  - delay: 129
+    content: m
+  - delay: 2250
+    content: ' '
+  - delay: 2012
+    content: D
+  - delay: 177
+    content: E
+  - delay: 1161
+    content: C
+  - delay: 418
+    content: I
+  - delay: 292
+    content: M
+  - delay: 181
+    content: A
+  - delay: 141
+    content: L
+  - delay: 2223
+    content: ' '
+  - delay: 1013
+    content: "\e[?25l\e[33;22H        \e[33;22H\e[?25h"
+  - delay: 855
+    content: D
+  - delay: 268
+    content: E
+  - delay: 767
+    content: C
+  - delay: 297
+    content: I
+  - delay: 209
+    content: M
+  - delay: 130
+    content: A
+  - delay: 176
+    content: L
+  - delay: 1065
+    content: (
+  - delay: 649
+    content: '1'
+  - delay: 425
+    content: '0'
+  - delay: 508
+    content: ','
+  - delay: 559
+    content: '2'
+  - delay: 1420
+    content: )
+  - delay: 933
+    content: "\r\n"
+  - delay: 15
+    content: '    -> '
+  - delay: 1912
+    content: )
+  - delay: 1691
+    content: ;
+  - delay: 1129
+    content: "\r\n"
+  - delay: 30
+    content: 'Query OK, 0 rows affected (0.029 sec)'
+  - delay: 9
+    content: "\e[?25l\e[37;1HMariaDB [lunoraebang]> \e[?25h"
+  - delay: 9191
+    content: C
+  - delay: 220
+    content: R
+  - delay: 207
+    content: E
+  - delay: 634
+    content: A
+  - delay: 188
+    content: T
+  - delay: 215
+    content: E
+  - delay: 1146
+    content: ' '
+  - delay: 605
+    content: T
+  - delay: 167
+    content: A
+  - delay: 155
+    content: B
+  - delay: 466
+    content: L
+  - delay: 235
+    content: E
+  - delay: 204
+    content: ' '
+  - delay: 1348
+    content: p
+  - delay: 264
+    content: e
+  - delay: 157
+    content: m
+  - delay: 125
+    content: e
+  - delay: 336
+    content: s
+  - delay: 223
+    content: a
+  - delay: 167
+    content: 'n'
+  - delay: 86
+    content: a
+  - delay: 107
+    content: 'n'
+  - delay: 2417
+    content: (
+  - delay: 849
+    content: "\r\n"
+  - delay: 13
+    content: '    -> '
+  - delay: 6065
+    content: i
+  - delay: 448
+    content: d
+  - delay: 862
+    content: _
+  - delay: 885
+    content: p
+  - delay: 191
+    content: e
+  - delay: 193
+    content: m
+  - delay: 114
+    content: e
+  - delay: 1092
+    content: s
+  - delay: 213
+    content: a
+  - delay: 148
+    content: 'n'
+  - delay: 75
+    content: a
+  - delay: 161
+    content: 'n'
+  - delay: 1589
+    content: ' '
+  - delay: 807
+    content: I
+  - delay: 194
+    content: 'N'
+  - delay: 277
+    content: T
+  - delay: 438
+    content: ' '
+  - delay: 662
+    content: A
+  - delay: 237
+    content: U
+  - delay: 178
+    content: 'N'
+  - delay: 283
+    content: T
+  - delay: 1261
+    content: "\e[?25l\e[38;25H    \e[38;25H\e[?25h"
+  - delay: 824
+    content: A
+  - delay: 541
+    content: U
+  - delay: 257
+    content: T
+  - delay: 366
+    content: O
+  - delay: 737
+    content: _
+  - delay: 782
+    content: I
+  - delay: 212
+    content: 'N'
+  - delay: 361
+    content: C
+  - delay: 187
+    content: R
+  - delay: 146
+    content: E
+  - delay: 221
+    content: M
+  - delay: 104
+    content: E
+  - delay: 158
+    content: 'N'
+  - delay: 272
+    content: T
+  - delay: 2307
+    content: ' '
+  - delay: 577
+    content: P
+  - delay: 409
+    content: R
+  - delay: 220
+    content: I
+  - delay: 173
+    content: M
+  - delay: 190
+    content: A
+  - delay: 235
+    content: R
+  - delay: 275
+    content: 'Y'
+  - delay: 1704
+    content: ' '
+  - delay: 327
+    content: K
+  - delay: 337
+    content: E
+  - delay: 187
+    content: 'Y'
+  - delay: 1760
+    content: ','
+  - delay: 742
+    content: "\r\n"
+  - delay: 9
+    content: '    -> '
+  - delay: 4775
+    content: i
+  - delay: 326
+    content: d
+  - delay: 1309
+    content: _
+  - delay: 1087
+    content: p
+  - delay: 342
+    content: r
+  - delay: 275
+    content: l
+  - delay: 213
+    content: a
+  - delay: 189
+    content: 'n'
+  - delay: 255
+    content: g
+  - delay: 129
+    content: g
+  - delay: 139
+    content: a
+  - delay: 1164
+    content: "\e[?25l\e[39;8H\e[11X\e[?25h"
+  - delay: 1364
+    content: i
+  - delay: 783
+    content: d
+  - delay: 982
+    content: _
+  - delay: 1150
+    content: p
+  - delay: 372
+    content: e
+  - delay: 253
+    content: l
+  - delay: 290
+    content: a
+  - delay: 242
+    content: 'n'
+  - delay: 265
+    content: g
+  - delay: 136
+    content: g
+  - delay: 176
+    content: a
+  - delay: 501
+    content: 'n'
+  - delay: 1707
+    content: ' '
+  - delay: 1980
+    content: I
+  - delay: 211
+    content: 'N'
+  - delay: 281
+    content: T
+  - delay: 1100
+    content: ','
+  - delay: 805
+    content: "\r\n"
+  - delay: 21
+    content: '    -> '
+  - delay: 5114
+    content: I
+  - delay: 361
+    content: D
+  - delay: 1066
+    content: "\e[?25l\e[40;8H  \e[40;8H\e[?25h"
+  - delay: 1302
+    content: i
+  - delay: 411
+    content: d
+  - delay: 842
+    content: _
+  - delay: 934
+    content: r
+  - delay: 323
+    content: u
+  - delay: 190
+    content: a
+  - delay: 150
+    content: 'n'
+  - delay: 242
+    content: g
+  - delay: 2320
+    content: ' '
+  - delay: 1577
+    content: I
+  - delay: 206
+    content: 'N'
+  - delay: 345
+    content: T
+  - delay: 1216
+    content: ','
+  - delay: 711
+    content: "\r\n"
+  - delay: 29
+    content: '    -> '
+  - delay: 4035
+    content: t
+  - delay: 181
+    content: a
+  - delay: 216
+    content: 'n'
+  - delay: 228
+    content: g
+  - delay: 127
+    content: g
+  - delay: 136
+    content: a
+  - delay: 623
+    content: l
+  - delay: 906
+    content: _
+  - delay: 7093
+    content: p
+  - delay: 347
+    content: e
+  - delay: 194
+    content: m
+  - delay: 123
+    content: e
+  - delay: 356
+    content: s
+  - delay: 237
+    content: a
+  - delay: 251
+    content: 'n'
+  - delay: 56
+    content: a
+  - delay: 124
+    content: 'n'
+  - delay: 1559
+    content: ' '
+  - delay: 1179
+    content: D
+  - delay: 314
+    content: A
+  - delay: 385
+    content: T
+  - delay: 321
+    content: E
+  - delay: 728
+    content: ','
+  - delay: 1286
+    content: "\r\n"
+  - delay: 31
+    content: '    -> '
+  - delay: 1326
+    content: d
+  - delay: 524
+    content: u
+  - delay: 275
+    content: r
+  - delay: 178
+    content: a
+  - delay: 384
+    content: s
+  - delay: 275
+    content: i
+  - delay: 1354
+    content: _
+  - delay: 342
+    content: j
+  - delay: 127
+    content: a
+  - delay: 185
+    content: m
+  - delay: 733
+    content: ' '
+  - delay: 1727
+    content: I
+  - delay: 214
+    content: 'N'
+  - delay: 281
+    content: T
+  - delay: 1850
+    content: ','
+  - delay: 340
+    content: "\r\n"
+  - delay: 19
+    content: '    -> '
+  - delay: 5244
+    content: t
+  - delay: 565
+    content: o
+  - delay: 357
+    content: t
+  - delay: 172
+    content: a
+  - delay: 1533
+    content: l
+  - delay: 1982
+    content: _
+  - delay: 961
+    content: b
+  - delay: 106
+    content: a
+  - delay: 193
+    content: 'y'
+  - delay: 90
+    content: a
+  - delay: 196
+    content: r
+  - delay: 436
+    content: ' '
+  - delay: 2322
+    content: D
+  - delay: 224
+    content: E
+  - delay: 380
+    content: C
+  - delay: 285
+    content: I
+  - delay: 268
+    content: M
+  - delay: 196
+    content: A
+  - delay: 182
+    content: L
+  - delay: 2574
+    content: (
+  - delay: 614
+    content: '1'
+  - delay: 474
+    content: '0'
+  - delay: 751
+    content: ','
+  - delay: 605
+    content: '2'
+  - delay: 3178
+    content: )
+  - delay: 5641
+    content: ','
+  - delay: 796
+    content: "\r\n"
+  - delay: 31
+    content: '    -> '
+  - delay: 7562
+    content: F
+  - delay: 317
+    content: R
+  - delay: 306
+    content: O
+  - delay: 1211
+    content: "\e[?25l\e[40;8H   \e[40;8H\e[?25h"
+  - delay: 958
+    content: F
+  - delay: 221
+    content: O
+  - delay: 417
+    content: R
+  - delay: 203
+    content: E
+  - delay: 349
+    content: I
+  - delay: 336
+    content: G
+  - delay: 249
+    content: 'N'
+  - delay: 1226
+    content: ' '
+  - delay: 927
+    content: K
+  - delay: 305
+    content: E
+  - delay: 217
+    content: 'Y'
+  - delay: 1474
+    content: ' '
+  - delay: 1325
+    content: (
+  - delay: 1364
+    content: i
+  - delay: 505
+    content: d
+  - delay: 942
+    content: _
+  - delay: 2098
+    content: p
+  - delay: 392
+    content: e
+  - delay: 273
+    content: l
+  - delay: 219
+    content: a
+  - delay: 225
+    content: 'n'
+  - delay: 251
+    content: g
+  - delay: 139
+    content: g
+  - delay: 103
+    content: a
+  - delay: 669
+    content: 'n'
+  - delay: 2740
+    content: )
+  - delay: 5028
+    content: ' '
+  - delay: 1073
+    content: R
+  - delay: 206
+    content: E
+  - delay: 404
+    content: F
+  - delay: 232
+    content: E
+  - delay: 178
+    content: R
+  - delay: 174
+    content: E
+  - delay: 785
+    content: 'N'
+  - delay: 368
+    content: C
+  - delay: 294
+    content: E
+  - delay: 179
+    content: S
+  - delay: 1745
+    content: ' '
+  - delay: 1533
+    content: p
+  - delay: 405
+    content: e
+  - delay: 650
+    content: l
+  - delay: 195
+    content: a
+  - delay: 216
+    content: 'n'
+  - delay: 221
+    content: g
+  - delay: 140
+    content: g
+  - delay: 97
+    content: a
+  - delay: 302
+    content: 'n'
+  - delay: 27791
+    content: (
+  - delay: 4548
+    content: i
+  - delay: 353
+    content: d
+  - delay: 1345
+    content: _
+  - delay: 2429
+    content: p
+  - delay: 315
+    content: e
+  - delay: 275
+    content: l
+  - delay: 270
+    content: a
+  - delay: 261
+    content: 'n'
+  - delay: 247
+    content: g
+  - delay: 139
+    content: g
+  - delay: 184
+    content: a
+  - delay: 645
+    content: 'n'
+  - delay: 2815
+    content: )
+  - delay: 1055
+    content: ','
+  - delay: 2665
+    content: "\r\n"
+  - delay: 33
+    content: '    -> '
+  - delay: 4166
+    content: F
+  - delay: 446
+    content: O
+  - delay: 366
+    content: R
+  - delay: 189
+    content: E
+  - delay: 241
+    content: I
+  - delay: 409
+    content: G
+  - delay: 259
+    content: 'N'
+  - delay: 1108
+    content: ' '
+  - delay: 569
+    content: K
+  - delay: 309
+    content: E
+  - delay: 221
+    content: 'Y'
+  - delay: 2062
+    content: ' '
+  - delay: 1816
+    content: (
+  - delay: 639
+    content: i
+  - delay: 312
+    content: d
+  - delay: 1201
+    content: _
+  - delay: 869
+    content: r
+  - delay: 343
+    content: u
+  - delay: 149
+    content: a
+  - delay: 183
+    content: 'n'
+  - delay: 243
+    content: g
+  - delay: 2401
+    content: )
+  - delay: 386
+    content: ' '
+  - delay: 1319
+    content: R
+  - delay: 197
+    content: E
+  - delay: 259
+    content: F
+  - delay: 198
+    content: E
+  - delay: 172
+    content: R
+  - delay: 176
+    content: E
+  - delay: 1296
+    content: 'N'
+  - delay: 380
+    content: C
+  - delay: 276
+    content: E
+  - delay: 224
+    content: S
+  - delay: 2912
+    content: ' '
+  - delay: 3753
+    content: r
+  - delay: 772
+    content: u
+  - delay: 171
+    content: a
+  - delay: 729
+    content: 'n'
+  - delay: 360
+    content: g
+  - delay: 2070
+    content: _
+  - delay: 755
+    content: k
+  - delay: 221
+    content: a
+  - delay: 878
+    content: r
+  - delay: 222
+    content: a
+  - delay: 307
+    content: o
+  - delay: 274
+    content: k
+  - delay: 750
+    content: e
+  - delay: 1912
+    content: (
+  - delay: 1334
+    content: i
+  - delay: 436
+    content: d
+  - delay: 1518
+    content: '-'
+  - delay: 1778
+    content: r
+  - delay: 440
+    content: u
+  - delay: 161
+    content: a
+  - delay: 163
+    content: 'n'
+  - delay: 245
+    content: g
+  - delay: 1737
+    content: )
+  - delay: 867
+    content: "\r\n"
+  - delay: 31
+    content: '    -> '
+  - delay: 3585
+    content: )
+  - delay: 1163
+    content: ;
+  - delay: 2707
+    content: "\r\nERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '-ruang)\r\n)' at line 9\r"
+  - delay: 27
+    content: "\nMariaDB [lunoraebang]>\e[1C"
+  - delay: 31514
+    content: ^V
+  - delay: 1080
+    content: "\e[?25l\e[40;24H  \e[40;24H\e[?25h"
+  - delay: 31509
+    content: C
+  - delay: 202
+    content: R
+  - delay: 172
+    content: E
+  - delay: 108
+    content: A
+  - delay: 609
+    content: T
+  - delay: 205
+    content: E
+  - delay: 1049
+    content: ' '
+  - delay: 4010
+    content: T
+  - delay: 112
+    content: A
+  - delay: 189
+    content: B
+  - delay: 430
+    content: L
+  - delay: 200
+    content: E
+  - delay: 570
+    content: ' '
+  - delay: 1121
+    content: p
+  - delay: 207
+    content: e
+  - delay: 167
+    content: m
+  - delay: 65
+    content: e
+  - delay: 274
+    content: s
+  - delay: 199
+    content: a
+  - delay: 127
+    content: 'n'
+  - delay: 99
+    content: a
+  - delay: 94
+    content: 'n'
+  - delay: 1619
+    content: (
+  - delay: 802
+    content: "\r\n"
+  - delay: 24
+    content: '    -> '
+  - delay: 2857
+    content: i
+  - delay: 292
+    content: d
+  - delay: 1376
+    content: _
+  - delay: 1107
+    content: p
+  - delay: 272
+    content: e
+  - delay: 204
+    content: m
+  - delay: 92
+    content: e
+  - delay: 359
+    content: s
+  - delay: 223
+    content: a
+  - delay: 167
+    content: 'n'
+  - delay: 85
+    content: a
+  - delay: 140
+    content: 'n'
+  - delay: 923
+    content: ' '
+  - delay: 590
+    content: I
+  - delay: 181
+    content: 'N'
+  - delay: 243
+    content: T
+  - delay: 230
+    content: ' '
+  - delay: 1224
+    content: A
+  - delay: 500
+    content: U
+  - delay: 243
+    content: T
+  - delay: 369
+    content: O
+  - delay: 748
+    content: _
+  - delay: 408
+    content: I
+  - delay: 211
+    content: 'N'
+  - delay: 295
+    content: C
+  - delay: 200
+    content: R
+  - delay: 249
+    content: E
+  - delay: 176
+    content: M
+  - delay: 49
+    content: E
+  - delay: 205
+    content: E
+  - delay: 1177
+    content: "\e[?25l\e[40;25H\e[13X\e[?25h"
+  - delay: 3697
+    content: A
+  - delay: 334
+    content: U
+  - delay: 228
+    content: T
+  - delay: 682
+    content: O
+  - delay: 857
+    content: _
+  - delay: 334
+    content: I
+  - delay: 320
+    content: 'N'
+  - delay: 504
+    content: C
+  - delay: 223
+    content: R
+  - delay: 235
+    content: E
+  - delay: 716
+    content: M
+  - delay: 228
+    content: E
+  - delay: 710
+    content: 'N'
+  - delay: 787
+    content: T
+  - delay: 2297
+    content: ' '
+  - delay: 615
+    content: P
+  - delay: 290
+    content: R
+  - delay: 212
+    content: I
+  - delay: 214
+    content: M
+  - delay: 152
+    content: A
+  - delay: 275
+    content: R
+  - delay: 290
+    content: 'Y'
+  - delay: 211
+    content: ' '
+  - delay: 248
+    content: K
+  - delay: 230
+    content: E
+  - delay: 225
+    content: 'Y'
+  - delay: 1022
+    content: ','
+  - delay: 1814
+    content: "\r\n"
+  - delay: 37
+    content: '    -> '
+  - delay: 1373
+    content: i
+  - delay: 319
+    content: d
+  - delay: 1030
+    content: _
+  - delay: 492
+    content: p
+  - delay: 577
+    content: e
+  - delay: 241
+    content: l
+  - delay: 253
+    content: a
+  - delay: 199
+    content: 'n'
+  - delay: 245
+    content: g
+  - delay: 144
+    content: g
+  - delay: 115
+    content: a
+  - delay: 647
+    content: 'n'
+  - delay: 1173
+    content: ' '
+  - delay: 604
+    content: I
+  - delay: 176
+    content: 'N'
+  - delay: 287
+    content: T
+  - delay: 1181
+    content: ','
+  - delay: 300
+    content: "\r\n"
+  - delay: 15
+    content: '    -> '
+  - delay: 3874
+    content: i
+  - delay: 310
+    content: d
+  - delay: 1425
+    content: _
+  - delay: 383
+    content: r
+  - delay: 334
+    content: u
+  - delay: 114
+    content: a
+  - delay: 182
+    content: 'n'
+  - delay: 243
+    content: g
+  - delay: 1433
+    content: ' '
+  - delay: 628
+    content: I
+  - delay: 175
+    content: 'N'
+  - delay: 285
+    content: T
+  - delay: 1729
+    content: ','
+  - delay: 3790
+    content: "\r\n"
+  - delay: 28
+    content: '    -> '
+  - delay: 2575
+    content: t
+  - delay: 138
+    content: a
+  - delay: 227
+    content: 'n'
+  - delay: 227
+    content: g
+  - delay: 146
+    content: g
+  - delay: 118
+    content: a
+  - delay: 649
+    content: l
+  - delay: 874
+    content: _
+  - delay: 855
+    content: p
+  - delay: 152
+    content: e
+  - delay: 266
+    content: m
+  - delay: 257
+    content: e
+  - delay: 306
+    content: s
+  - delay: 252
+    content: a
+  - delay: 1628
+    content: 'n'
+  - delay: 104
+    content: a
+  - delay: 263
+    content: 'n'
+  - delay: 11063
+    content: ' '
+  - delay: 906
+    content: D
+  - delay: 118
+    content: A
+  - delay: 198
+    content: T
+  - delay: 230
+    content: E
+  - delay: 1463
+    content: ','
+  - delay: 394
+    content: "\r\n"
+  - delay: 33
+    content: '    -> '
+  - delay: 4641
+    content: d
+  - delay: 532
+    content: u
+  - delay: 273
+    content: r
+  - delay: 189
+    content: a
+  - delay: 177
+    content: s
+  - delay: 733
+    content: i
+  - delay: 3610
+    content: _
+  - delay: 658
+    content: j
+  - delay: 151
+    content: a
+  - delay: 174
+    content: m
+  - delay: 1130
+    content: ' '
+  - delay: 1992
+    content: I
+  - delay: 194
+    content: 'N'
+  - delay: 302
+    content: T
+  - delay: 1626
+    content: ','
+  - delay: 327
+    content: "\r\n"
+  - delay: 32
+    content: '    -> '
+  - delay: 3837
+    content: t
+  - delay: 445
+    content: o
+  - delay: 446
+    content: t
+  - delay: 227
+    content: a
+  - delay: 1090
+    content: l
+  - delay: 729
+    content: _
+  - delay: 518
+    content: b
+  - delay: 159
+    content: a
+  - delay: 146
+    content: 'y'
+  - delay: 125
+    content: a
+  - delay: 237
+    content: r
+  - delay: 1766
+    content: ' '
+  - delay: 1119
+    content: D
+  - delay: 354
+    content: E
+  - delay: 426
+    content: C
+  - delay: 506
+    content: I
+  - delay: 260
+    content: M
+  - delay: 146
+    content: A
+  - delay: 227
+    content: L
+  - delay: 963
+    content: (
+  - delay: 654
+    content: '1'
+  - delay: 467
+    content: '0'
+  - delay: 860
+    content: ','
+  - delay: 596
+    content: '2'
+  - delay: 1327
+    content: )
+  - delay: 2536
+    content: ','
+  - delay: 454
+    content: "\r\n"
+  - delay: 23
+    content: '    -> '
+  - delay: 3390
+    content: F
+  - delay: 399
+    content: O
+  - delay: 374
+    content: R
+  - delay: 187
+    content: E
+  - delay: 338
+    content: I
+  - delay: 422
+    content: G
+  - delay: 273
+    content: 'N'
+  - delay: 1297
+    content: ' '
+  - delay: 395
+    content: K
+  - delay: 397
+    content: E
+  - delay: 226
+    content: 'Y'
+  - delay: 938
+    content: ' '
+  - delay: 1038
+    content: (
+  - delay: 940
+    content: i
+  - delay: 317
+    content: d
+  - delay: 946
+    content: _
+  - delay: 1021
+    content: p
+  - delay: 241
+    content: e
+  - delay: 226
+    content: l
+  - delay: 272
+    content: a
+  - delay: 174
+    content: 'n'
+  - delay: 225
+    content: g
+  - delay: 128
+    content: g
+  - delay: 146
+    content: a
+  - delay: 429
+    content: 'n'
+  - delay: 1988
+    content: '0'
+  - delay: 641
+    content: ' '
+  - delay: 1371
+    content: "\e[?25l\e[40;20H\e[15X\e[?25h"
+  - delay: 1377
+    content: (
+  - delay: 864
+    content: i
+  - delay: 303
+    content: d
+  - delay: 1168
+    content: _
+  - delay: 980
+    content: p
+  - delay: 271
+    content: e
+  - delay: 271
+    content: l
+  - delay: 299
+    content: a
+  - delay: 177
+    content: 'n'
+  - delay: 258
+    content: g
+  - delay: 145
+    content: g
+  - delay: 184
+    content: a
+  - delay: 441
+    content: 'n'
+  - delay: 2410
+    content: )
+  - delay: 2554
+    content: ' '
+  - delay: 1042
+    content: R
+  - delay: 197
+    content: E
+  - delay: 291
+    content: F
+  - delay: 251
+    content: E
+  - delay: 166
+    content: R
+  - delay: 144
+    content: E
+  - delay: 498
+    content: 'N'
+  - delay: 391
+    content: C
+  - delay: 243
+    content: E
+  - delay: 161
+    content: S
+  - delay: 933
+    content: ' '
+  - delay: 3186
+    content: p
+  - delay: 287
+    content: e
+  - delay: 281
+    content: l
+  - delay: 1065
+    content: a
+  - delay: 252
+    content: 'n'
+  - delay: 234
+    content: g
+  - delay: 139
+    content: g
+  - delay: 344
+    content: a
+  - delay: 499
+    content: 'n'
+  - delay: 1507
+    content: (
+  - delay: 1334
+    content: i
+  - delay: 343
+    content: d
+  - delay: 1289
+    content: _
+  - delay: 903
+    content: p
+  - delay: 236
+    content: e
+  - delay: 252
+    content: l
+  - delay: 178
+    content: a
+  - delay: 213
+    content: 'n'
+  - delay: 220
+    content: g
+  - delay: 140
+    content: g
+  - delay: 130
+    content: a
+  - delay: 659
+    content: 'n'
+  - delay: 866
+    content: )
+  - delay: 1318
+    content: ','
+  - delay: 803
+    content: "\r\n"
+  - delay: 26
+    content: '    -> '
+  - delay: 2608
+    content: F
+  - delay: 422
+    content: O
+  - delay: 365
+    content: R
+  - delay: 204
+    content: E
+  - delay: 663
+    content: I
+  - delay: 285
+    content: G
+  - delay: 277
+    content: 'N'
+  - delay: 543
+    content: ' '
+  - delay: 422
+    content: K
+  - delay: 440
+    content: E
+  - delay: 234
+    content: 'Y'
+  - delay: 703
+    content: ' '
+  - delay: 2132
+    content: (
+  - delay: 1683
+    content: I
+  - delay: 319
+    content: D
+  - delay: 820
+    content: "\e[?25l\e[40;20H   \e[40;20H\e[?25h"
+  - delay: 1291
+    content: (
+  - delay: 728
+    content: i
+  - delay: 290
+    content: d
+  - delay: 1895
+    content: _
+  - delay: 513
+    content: r
+  - delay: 377
+    content: u
+  - delay: 128
+    content: a
+  - delay: 144
+    content: 'n'
+  - delay: 253
+    content: g
+  - delay: 1478
+    content: )
+  - delay: 530
+    content: ' '
+  - delay: 776
+    content: R
+  - delay: 184
+    content: E
+  - delay: 253
+    content: F
+  - delay: 195
+    content: E
+  - delay: 152
+    content: R
+  - delay: 150
+    content: E
+  - delay: 618
+    content: 'N'
+  - delay: 395
+    content: C
+  - delay: 257
+    content: E
+  - delay: 148
+    content: S
+  - delay: 645
+    content: ' '
+  - delay: 5332
+    content: r
+  - delay: 360
+    content: u
+  - delay: 154
+    content: a
+  - delay: 182
+    content: 'n'
+  - delay: 247
+    content: g
+  - delay: 1434
+    content: _
+  - delay: 676
+    content: k
+  - delay: 182
+    content: a
+  - delay: 515
+    content: r
+  - delay: 593
+    content: a
+  - delay: 1239
+    content: i
+  - delay: 199
+    content: k
+  - delay: 414
+    content: e
+  - delay: 1078
+    content: "\e[?25l\e[40;42H\e[13X\e[?25h"
+  - delay: 1135
+    content: r
+  - delay: 382
+    content: u
+  - delay: 176
+    content: a
+  - delay: 144
+    content: 'n'
+  - delay: 226
+    content: g
+  - delay: 1063
+    content: _
+  - delay: 648
+    content: k
+  - delay: 201
+    content: a
+  - delay: 242
+    content: r
+  - delay: 118
+    content: a
+  - delay: 308
+    content: o
+  - delay: 634
+    content: k
+  - delay: 601
+    content: e
+  - delay: 2431
+    content: (
+  - delay: 690
+    content: i
+  - delay: 343
+    content: d
+  - delay: 949
+    content: _
+  - delay: 882
+    content: r
+  - delay: 319
+    content: u
+  - delay: 136
+    content: a
+  - delay: 190
+    content: 'n'
+  - delay: 240
+    content: g
+  - delay: 1421
+    content: )
+  - delay: 926
+    content: "\r\n"
+  - delay: 28
+    content: '    -> '
+  - delay: 2205
+    content: )
+  - delay: 2107
+    content: ;
+  - delay: 33493
+    content: "\r\n"
+  - delay: 71
+    content: "Query OK, 0 rows affected (0.071 sec)\r\n"
+  - delay: 19
+    content: "\nMariaDB [lunoraebang]>\e[1C"
+  - delay: 180590
+    content: ' '
+  - delay: 271298
+    content: e
+  - delay: 279
+    content: x
+  - delay: 396
+    content: i
+  - delay: 1212
+    content: i
+  - delay: 252
+    content: t
+  - delay: 862
+    content: "\e[?25l\e[40;25H     \e[40;25H\e[?25h"
+  - delay: 157
+    content: "\b \b"
+  - delay: 893
+    content: e
+  - delay: 263
+    content: x
+  - delay: 367
+    content: i
+  - delay: 279
+    content: t
+  - delay: 426
+    content: "\r\nBye\r"
+  - delay: 18
+    content: |+
+
+  - delay: 61
+    content: 'PS C:\xampp2\mysql\bin> '
+  - delay: 1132
+    content: "\e[?25l"
+  - delay: 18
+    content: "\e[93me\e[?25h"
+  - delay: 215
+    content: "\e[m\e[?25l"
+  - delay: 9
+    content: "\e[93m\bex\e[?25h"
+  - delay: 415
+    content: "\e[m\e[?25l"
+  - delay: 17
+    content: "\e[93m\e[40;25Hexi\e[?25h"
+  - delay: 365
+    content: "\e[m\e[?25l"
+  - delay: 21
+    content: "\e[92m\e[40;25Hexit\e[?25h"
+  - delay: 408
+    content: "\e[m"
+  - delay: 10
+    content: "\r\n"
